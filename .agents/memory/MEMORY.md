@@ -1,0 +1,1 @@
+- [Sourcing images from a DOCX by position](docx-image-sourcing.md) — never infer image-to-claim mapping from sequential numbering; verify against extracted text+image order and view contents first.
