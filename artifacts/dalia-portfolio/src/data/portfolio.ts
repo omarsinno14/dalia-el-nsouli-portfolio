@@ -321,9 +321,8 @@ export const projects: Project[] = [
       {
         title: 'Adobe Illustrator — sticker designs',
         images: [
-          { src: `${HAWA}/image83.webp`, alt: 'HAWA Initiative sticker design created in Adobe Illustrator', caption: 'Sticker design created in Adobe Illustrator' },
-          { src: `${HAWA}/image84.webp`, alt: 'HAWA Initiative sticker design created in Adobe Illustrator', caption: 'Sticker design created in Adobe Illustrator' },
-          { src: `${HAWA}/image85.webp`, alt: 'HAWA Initiative sticker design created in Adobe Illustrator', caption: 'Sticker design created in Adobe Illustrator' },
+          { src: `${HAWA}/stickers-1.jpg`, alt: 'HAWA Initiative sticker designs — evil eye, cedar tree, Beirut taxi, drawn in Adobe Illustrator', caption: 'Evil eye, cedar tree & Beirut taxi — drawn in Adobe Illustrator' },
+          { src: `${HAWA}/stickers-2.jpg`, alt: 'HAWA Initiative sticker designs — coffee cup and manoushe, drawn in Adobe Illustrator', caption: 'Lebanese coffee cup & manoushe — drawn in Adobe Illustrator' },
         ],
       },
       {
