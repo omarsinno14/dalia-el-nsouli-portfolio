@@ -223,8 +223,8 @@ export const projects: Project[] = [
     oneLiner: 'Taking a youth led education charity from a name and a mission to a full visual identity and campaign calendar.',
     featured: true,
     coverImage: {
-      src: `${HAWA}/image83.webp`,
-      alt: 'HAWA Initiative brand identity — final logo mark',
+      src: `${HAWA}/hawa-logo.png`,
+      alt: 'HAWA Initiative logo',
     },
     quickFacts: [
       { label: 'Organization', value: 'HAWA Initiative' },
