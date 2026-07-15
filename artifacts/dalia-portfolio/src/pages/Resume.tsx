@@ -73,6 +73,7 @@ export function Resume() {
               <span className="px-6 py-3 border border-foreground/10 bg-card text-foreground font-medium">NMUN</span>
               <span className="px-6 py-3 border border-foreground/10 bg-card text-foreground font-medium">McGill University</span>
               <span className="px-6 py-3 border border-foreground/10 bg-card text-foreground font-medium">Enactus</span>
+              <span className="px-6 py-3 border border-foreground/10 bg-card text-foreground font-medium">Radiant Girls</span>
             </div>
           </section>
         </div>

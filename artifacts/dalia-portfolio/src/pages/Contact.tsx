@@ -39,10 +39,21 @@ export function Contact() {
                     <div className="font-medium text-lg">{ref.name}</div>
                     <div className="text-foreground/70 text-sm">{ref.role}</div>
                     <div className="text-muted-foreground text-xs uppercase tracking-wider mt-1">{ref.organization}</div>
+                    <div className="mt-2 space-y-1">
+                      {ref.email && (
+                        <a href={`mailto:${ref.email}`} className="block text-sm text-primary hover:underline">
+                          {ref.email}
+                        </a>
+                      )}
+                      {ref.phone && (
+                        <a href={`tel:${ref.phone.replace(/\s/g, '')}`} className="block text-sm text-foreground/60 hover:text-foreground transition-colors">
+                          {ref.phone}
+                        </a>
+                      )}
+                    </div>
                   </div>
                 ))}
               </div>
-              <p className="mt-12 text-sm text-muted-foreground italic">Contact details available upon request.</p>
             </FadeIn>
           </div>
 

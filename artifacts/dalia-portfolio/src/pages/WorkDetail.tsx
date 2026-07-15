@@ -1,9 +1,10 @@
 import { projects } from "@/data/portfolio";
 import { useRoute, Link } from "wouter";
 import { FadeIn } from "@/components/animations";
-import { ArrowLeft } from "lucide-react";
+import { ArrowLeft, ExternalLink as ExternalLinkIcon } from "lucide-react";
 import { NotFound } from "./NotFound";
 import { ImageGallery } from "@/components/Lightbox";
+import { VideoGallery } from "@/components/VideoGallery";
 
 export function WorkDetail() {
   const [, params] = useRoute("/work/:slug");
@@ -83,10 +84,40 @@ export function WorkDetail() {
               {project.galleries.map((group, gi) => (
                 <div key={gi}>
                   <h3 className="text-sm font-bold uppercase tracking-widest text-muted-foreground mb-5">{group.title}</h3>
-                  <ImageGallery images={group.images} />
+                  {group.images.length > 0 && <ImageGallery images={group.images} />}
+                  {group.videos && group.videos.length > 0 && (
+                    <div className={group.images.length > 0 ? 'mt-6' : ''}>
+                      <VideoGallery videos={group.videos} />
+                    </div>
+                  )}
                 </div>
               ))}
             </div>
+
+            {project.externalLinks && project.externalLinks.length > 0 && (
+              <FadeIn>
+                <h2 className="text-2xl font-display font-medium mb-6">Links</h2>
+                <div className="space-y-4">
+                  {project.externalLinks.map((link, i) => (
+                    <a
+                      key={i}
+                      href={link.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-start gap-4 p-5 border border-foreground/10 bg-card hover:border-primary/40 hover:bg-secondary/50 transition-all group"
+                    >
+                      <ExternalLinkIcon className="w-5 h-5 text-primary mt-0.5 shrink-0 group-hover:scale-110 transition-transform" />
+                      <div>
+                        <div className="font-medium text-foreground group-hover:text-primary transition-colors">{link.label}</div>
+                        {link.description && (
+                          <div className="text-sm text-muted-foreground mt-1 leading-relaxed">{link.description}</div>
+                        )}
+                      </div>
+                    </a>
+                  ))}
+                </div>
+              </FadeIn>
+            )}
           </FadeIn>
 
           {project.challenge && (

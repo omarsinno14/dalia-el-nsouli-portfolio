@@ -33,12 +33,27 @@ export interface ProjectImage {
 export interface ImageGroup {
   title: string;
   images: ProjectImage[];
+  videos?: ProjectVideo[];
 }
 
 export interface Reference {
   name: string;
   role: string;
   organization: string;
+  email?: string;
+  phone?: string;
+}
+
+export interface ProjectVideo {
+  src: string;
+  title: string;
+  poster?: string;
+}
+
+export interface ExternalLink {
+  label: string;
+  href: string;
+  description?: string;
 }
 
 export interface Project {
@@ -60,6 +75,7 @@ export interface Project {
   approach: string;
   execution: string;
   galleries: ImageGroup[];
+  externalLinks?: ExternalLink[];
   challenge?: string;
   results: string[];
   reflection: string;
@@ -120,6 +136,9 @@ export const skillsTools: SkillTool[] = [
   { name: 'Instagram', category: 'Social & Distribution' },
   { name: 'Facebook', category: 'Social & Distribution' },
   { name: 'Excel', category: 'Productivity' },
+  { name: 'Power BI', category: 'Productivity' },
+  { name: 'Tableau', category: 'Productivity' },
+  { name: 'Asana', category: 'Productivity' },
 ];
 
 export const capabilities: Capability[] = [
@@ -156,10 +175,33 @@ export const capabilities: Capability[] = [
 ];
 
 export const references: Reference[] = [
-  { name: 'Yvonne Bejjani', role: 'Co-founder', organization: 'HAWA Initiative' },
-  { name: 'Matthieu Juge', role: 'Co-founder', organization: 'HAWA Initiative' },
-  { name: 'Lea Hamze', role: 'Project Manager, Production and Logistics', organization: 'IEFA (International Economic Forum of the Americas)' },
-  { name: 'Melody Ferre', role: 'Contact', organization: 'Felix and Norton' },
+  {
+    name: 'Yvonne Bejjani',
+    role: 'Co-founder',
+    organization: 'HAWA Initiative',
+    email: 'ybejjani2005@gmail.com',
+    phone: '+1 (438) 924-6369',
+  },
+  {
+    name: 'Matthieu Juge',
+    role: 'Co-founder',
+    organization: 'HAWA Initiative',
+    email: 'matthieu.juge@mail.mcgill.ca',
+    phone: '+33 767 489 793',
+  },
+  {
+    name: 'Lea Hamze',
+    role: 'Project Manager, Production and Logistics',
+    organization: 'IEFA (International Economic Forum of the Americas)',
+    phone: '+1 (514) 571-2372',
+  },
+  {
+    name: 'Melody Ferre',
+    role: 'Contact',
+    organization: 'Felix and Norton',
+    email: 'melody@felixandnorton.com',
+    phone: '+1 (438) 221-6568',
+  },
 ];
 
 // ---------------------------------------------------------------------------
@@ -181,8 +223,8 @@ export const projects: Project[] = [
     oneLiner: 'Taking a youth led education charity from a name and a mission to a full visual identity and campaign calendar.',
     featured: true,
     coverImage: {
-      src: `${HAWA}/image96.webp`,
-      alt: 'HAWA Initiative 5km Halloween Fun Run event flyer',
+      src: `${HAWA}/image83.webp`,
+      alt: 'HAWA Initiative brand identity — final logo mark',
     },
     quickFacts: [
       { label: 'Organization', value: 'HAWA Initiative' },
@@ -357,12 +399,29 @@ export const projects: Project[] = [
           { src: '/assets/work/student-conferences/image115.webp', alt: 'Opening ceremony recap, delegate stage moment' },
           { src: '/assets/work/student-conferences/image113.webp', alt: 'SSUNS opening ceremony recap post' },
         ],
+        videos: [
+          { src: '/assets/work/student-conferences/icao-ssuns-reel-2.mp4', title: 'ICAO SSUNS Reel 2' },
+          { src: '/assets/work/student-conferences/icao-ssuns-reel.mp4', title: 'ICAO SSUNS Reel' },
+          { src: '/assets/work/student-conferences/day2-recap-ssuns.mp4', title: 'Day 2 Recap SSUNS Reel 3' },
+        ],
       },
       {
         title: 'NMUN delegation fundraiser',
         images: [
           { src: '/assets/work/ai-assisted-design/image50.webp', alt: 'NMUN GoFundMe sticker, designed with the help of ChatGPT and distributed across McGill' },
         ],
+      },
+    ],
+    externalLinks: [
+      {
+        label: 'NMUN New York Trip — Recap Video',
+        href: 'https://drive.google.com/file/d/1p3mmja6CHxT6khfBhnP__dkqI3X7q2r4/view?usp=sharing',
+        description: 'A three-minute recap of our NMUN New York trip, edited in CapCut Pro. Created for the NMUN video contest.',
+      },
+      {
+        label: 'NMUN McGill — TikTok',
+        href: 'https://www.tiktok.com/@nmun.mcgill',
+        description: 'TikTok page I put in place for NMUN McGill — filmed, boosted, and created reels, drafted content ideas, and grew visibility for the newly formed club.',
       },
     ],
     results: [
@@ -481,10 +540,12 @@ export const contentPortfolio: ContentPortfolioItem[] = [
       },
       {
         title: 'International Women\u2019s Day',
-        images: Array.from({ length: 6 }, (_, i) => ({
-          src: `/assets/work/womens-day/image${29 + i}.webp`,
-          alt: 'International Women\u2019s Day social content',
-        })),
+        images: [
+          { src: '/assets/work/womens-day/image34.webp', alt: 'International Women\u2019s Day social content' },
+        ],
+        videos: [
+          { src: '/assets/work/radiant-girls/qa-camp-experience.mp4', title: 'Q&A about camp experience' },
+        ],
       },
     ],
   },
