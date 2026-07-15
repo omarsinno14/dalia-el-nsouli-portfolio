@@ -1,0 +1,1195 @@
+# Build a Premium Marketing Portfolio Website
+
+Act as a senior UI/UX designer, award-winning digital portfolio designer, front-end engineer, information architect, marketing strategist, copy editor, and hiring-experience specialist.
+
+Your task is to design and build a complete, highly polished, production-ready personal marketing portfolio website for **[CANDIDATE NAME]**, who is applying for a **Marketing Coordinator position at the Business Development Bank of Canada, commonly known as BDC**.
+
+The website will be shared directly with a hiring manager. It must make the candidate’s experience, previous work, marketing judgment, organization, creativity, communication skills, and measurable contributions immediately clear.
+
+This is not a generic personal portfolio and must not look like an AI-generated template. It should look like a custom website created by an experienced product designer and professional front-end development studio.
+
+---
+
+# 1. Source Material and Content Rules
+
+Carefully review every uploaded file before designing the website, especially:
+
+* The uploaded Word document containing the candidate’s information
+* The candidate’s résumé
+* Project images and screenshots
+* Campaign graphics
+* Social media posts
+* Event materials
+* Presentations
+* Videos
+* Reports
+* Certifications
+* Testimonials
+* Portfolio links
+* LinkedIn and contact information
+* The Marketing Coordinator job description, when provided
+
+Treat these uploaded materials as the **single source of truth**.
+
+Extract and organize all useful information from the Word document, including:
+
+* Candidate name
+* Professional title
+* Personal introduction
+* Work experience
+* Education
+* Marketing projects
+* Campaigns
+* Events
+* Social media work
+* Content creation
+* Email marketing
+* Research
+* Reporting
+* Analytics
+* Tools and software
+* Languages
+* Certifications
+* Awards
+* Volunteer work
+* Testimonials
+* Results and performance metrics
+* Contact details
+* Links
+* Images and visual assets
+
+Do not invent employers, responsibilities, project details, dates, budgets, metrics, testimonials, client names, or results.
+
+When the source material does not provide a numerical result:
+
+* Use a clear qualitative outcome
+* Describe the contribution honestly
+* Emphasize the process, thinking, collaboration, or deliverables
+* Omit unsupported metrics
+* Never create fake percentages, engagement numbers, revenue results, or audience figures
+
+Rewrite the supplied content to make it concise, professional, confident, specific, and easy to scan. Preserve all facts.
+
+Avoid empty marketing language such as:
+
+* Marketing guru
+* Passionate visionary
+* Results-driven rockstar
+* Disruptive thinker
+* Ninja
+* Game changer
+* Synergy expert
+
+Instead, demonstrate the candidate’s value through actual work, responsibilities, decisions, deliverables, and outcomes.
+
+---
+
+# 2. Primary Website Objective
+
+The website must help a hiring manager understand the following within approximately 30 seconds:
+
+1. Who the candidate is
+2. What kind of marketing work they have completed
+3. What their strongest skills are
+4. How they approach projects
+5. What results or value they contributed
+6. Why they are a strong fit for a Marketing Coordinator role
+7. How to view their résumé or contact them
+
+The website must position the candidate as someone who can:
+
+* Coordinate multiple marketing initiatives
+* Maintain brand consistency
+* Create and organize content
+* Support campaigns from planning through execution
+* Communicate with internal and external stakeholders
+* Manage timelines and deliverables
+* Contribute to digital and traditional marketing
+* Support social media and email marketing
+* Coordinate events when applicable
+* Track results and prepare reports
+* Turn information into clear marketing communications
+* Work carefully within a professional and regulated organization
+* Understand audiences and business objectives
+* Collaborate across teams
+* Support Canadian entrepreneurs and business-focused initiatives
+
+Only emphasize skills that are supported by the candidate’s uploaded information.
+
+---
+
+# 3. Strategic Positioning
+
+The portfolio should communicate the following brand personality:
+
+* Professional
+* Intelligent
+* Organized
+* Trustworthy
+* Warm
+* Modern
+* Creative without being overly artistic
+* Confident without being arrogant
+* Business-oriented
+* Detail-oriented
+* Human and approachable
+
+The design should feel appropriate for a candidate applying to a respected Canadian financial and business-development organization.
+
+It should combine:
+
+* The trust and clarity of a professional financial institution
+* The storytelling quality of a strong creative portfolio
+* The structure of a consulting case study
+* The warmth and personality of a modern personal brand
+
+Do not copy BDC’s website.
+
+Do not use the BDC logo.
+
+Do not imply that the portfolio is affiliated with, endorsed by, or produced for BDC.
+
+The connection to BDC should come through thoughtful content, professionalism, business awareness, accessibility, and subtle alignment with entrepreneur-focused work—not imitation.
+
+---
+
+# 4. Visual Direction
+
+Create a clean, editorial, premium, highly intentional visual identity.
+
+The website should not look like:
+
+* A generic résumé template
+* A startup landing page
+* A student assignment
+* A graphic-design portfolio with excessive decoration
+* A banking website clone
+* A Canva template
+* An AI-generated website
+* A page filled with gradients and floating blobs
+* A collection of identical cards
+* A dark cyberpunk website
+* A glassmorphism dashboard
+
+Use generous whitespace, excellent typography, meaningful hierarchy, large project imagery, structured case studies, and subtle movement.
+
+## Recommended Colour Palette
+
+Use the following palette unless the uploaded personal branding provides a stronger, professionally designed alternative:
+
+### Primary colours
+
+* Deep Ink: `#15191D`
+* Warm Ivory: `#F7F4EF`
+* Pure White: `#FFFFFF`
+
+### Accent colours
+
+* Confident Coral Red: `#E64B40`
+* Soft Coral: `#F5D7D2`
+* Muted Sage: `#CEDFD6`
+* Light Sand: `#EAE3D9`
+
+### Supporting colours
+
+* Slate Text: `#5D656D`
+* Light Border: `#DDDAD4`
+* Soft Surface: `#F1EEE8`
+* Success Green: `#387A58`
+
+Use Deep Ink and Warm Ivory as the dominant colours.
+
+Use coral red selectively for:
+
+* Important calls to action
+* Active navigation states
+* Small labels
+* Key results
+* Links
+* Focus indicators
+* Important visual accents
+
+Do not overuse the accent colour. Approximately 10% of the interface should use the primary accent.
+
+Ensure all text and interface combinations meet WCAG AA contrast requirements.
+
+## Typography
+
+Use a professional, modern sans-serif pairing.
+
+Recommended:
+
+* Headings: **Manrope**
+* Body and interface text: **Inter**
+
+Use local or properly loaded web fonts with sensible fallbacks.
+
+Typography should feel confident and editorial:
+
+* Hero heading: approximately 64–80px on large desktop
+* Page headings: approximately 48–64px
+* Section headings: approximately 34–44px
+* Body text: 17–19px
+* Small labels: 12–14px
+* Comfortable line height
+* No excessively thin font weights
+* No text smaller than 14px for meaningful interface content
+
+Use sentence case rather than unnecessary all-capital headings. Small eyebrow labels may use uppercase with restrained letter spacing.
+
+---
+
+# 5. Layout System
+
+Use a responsive 12-column grid.
+
+Recommended specifications:
+
+* Maximum content width: 1240–1320px
+* Main text width: 650–760px
+* Desktop side padding: 48–72px
+* Tablet side padding: 32px
+* Mobile side padding: 20px
+* Section spacing: 96–144px on desktop
+* Section spacing: 64–88px on mobile
+* Border radius: generally 12–20px
+* Buttons: approximately 48–54px high
+* Clear and consistent spacing scale
+
+Use asymmetric layouts selectively to create editorial interest, but maintain strong alignment.
+
+Avoid placing every section inside a card. Use cards only when they improve organization.
+
+Allow strong portfolio visuals to occupy generous space.
+
+---
+
+# 6. Website Architecture
+
+Build a multi-page portfolio with the following routes:
+
+* `/` — Home
+* `/work` — All work and projects
+* `/work/[project-slug]` — Individual case-study pages
+* `/about` — About and professional story
+* `/resume` — Résumé and experience
+* `/contact` — Contact information
+
+When the amount of content does not justify a separate page, intelligently consolidate it without weakening the experience.
+
+Include a custom 404 page consistent with the visual system.
+
+---
+
+# 7. Global Navigation
+
+Create a clean sticky navigation bar.
+
+Navigation should contain:
+
+* Candidate name or personal wordmark
+* Work
+* About
+* Résumé
+* Contact
+
+Include a clear primary call to action:
+
+* “View résumé”
+* “Get in touch”
+* Or another appropriate action based on the uploaded content
+
+Navigation behaviour:
+
+* Transparent or blended into the hero at the top
+* Transitions into a subtle solid background after scrolling
+* Uses a light border or small shadow
+* Remains compact
+* Shows the current page clearly
+* Includes an accessible mobile menu
+* Closes automatically after selecting a link
+* Supports keyboard navigation
+* Does not cover page headings when navigating to anchors
+
+Do not place social media icons prominently in the main navigation. Keep LinkedIn and other secondary links in the footer or contact area unless they are central to the candidate’s work.
+
+---
+
+# 8. Homepage Structure
+
+## Section 1: Hero
+
+Create an immediate and memorable hero section.
+
+Include:
+
+* Candidate name
+* Precise professional positioning statement
+* A concise one- or two-sentence introduction
+* Primary button: “Explore selected work”
+* Secondary button: “View résumé”
+* Candidate photo only when a professional-quality image is provided
+* A subtle supporting graphic or project collage when appropriate
+
+The main statement should be based on the candidate’s actual strengths.
+
+Possible structural direction:
+
+“[Candidate Name] is a marketing professional who brings campaigns, content, coordination and audience insight together.”
+
+Do not use that sentence automatically. Derive a stronger and more accurate statement from the supplied content.
+
+Avoid generic claims such as “I create impactful experiences.”
+
+The hero should feel polished, calm, and confident—not loud.
+
+## Section 2: Professional Proof Strip
+
+Create a compact, visually elegant proof section using verified information such as:
+
+* Years of relevant experience
+* Number of projects or campaigns
+* Industries worked in
+* Platforms or channels managed
+* Languages
+* Certifications
+* Organizations supported
+* Events coordinated
+
+Only display statistics supported by the uploaded information.
+
+When no reliable numerical proof exists, use concise capability statements instead.
+
+## Section 3: Selected Work
+
+Show the strongest three to five projects.
+
+Each project card should include:
+
+* Project title
+* Organization or client
+* Project category
+* Candidate’s role
+* One-sentence project description
+* Strong visual preview
+* One key result or contribution
+* Relevant skill tags
+* Link to the complete case study
+
+Use varied layouts so the section does not look like a repetitive card grid.
+
+For example:
+
+* One large featured project
+* Two supporting projects in a split layout
+* One full-width campaign or event project
+
+Select projects based on relevance and quality, not simply chronological order.
+
+## Section 4: What the Candidate Brings
+
+Create a concise capabilities section using four to six evidence-based categories, such as:
+
+* Campaign coordination
+* Content and communications
+* Social media
+* Events and partnerships
+* Analytics and reporting
+* Brand consistency
+* Email marketing
+* Market research
+* Stakeholder coordination
+* Project organization
+
+For every capability, include a short explanation grounded in the candidate’s experience.
+
+Do not create generic progress bars or arbitrary skill percentages.
+
+## Section 5: Marketing Approach
+
+Show how the candidate thinks and works.
+
+Use a simple four-step process such as:
+
+1. Understand
+2. Plan
+3. Coordinate
+4. Measure and improve
+
+Adapt the labels to match the candidate’s actual working style.
+
+Each step should explain what the candidate does, not merely state a buzzword.
+
+This section should demonstrate organized thinking and reassure the hiring manager that the candidate can manage details and follow through.
+
+## Section 6: Experience Snapshot
+
+Create an attractive visual timeline with:
+
+* Employer or organization
+* Position
+* Dates
+* One-line role summary
+* Two or three strongest contributions
+
+Keep it concise on the homepage and link to the full résumé page.
+
+## Section 7: Fit for the Opportunity
+
+Add a subtle, thoughtful section explaining why the candidate’s experience is relevant to a Marketing Coordinator role in an entrepreneur-focused, professional organization.
+
+Possible themes include:
+
+* Clear communication
+* Cross-functional coordination
+* Audience awareness
+* Business-focused storytelling
+* Supporting multiple stakeholders
+* Reliable execution
+* Learning quickly
+* Working within established brand standards
+* Translating complex information into accessible content
+
+Do not write an exaggerated cover letter.
+
+Do not repeatedly mention BDC.
+
+The section should feel like a clear summary of professional fit rather than an attempt to flatter the employer.
+
+Suggested heading directions:
+
+* “Ready to contribute”
+* “Built for coordinated marketing”
+* “Marketing with structure and purpose”
+* “Where my experience adds value”
+
+Select the strongest option based on the supplied information.
+
+## Section 8: Testimonial or Recognition
+
+When testimonials, recommendations, awards, or positive feedback are included in the uploaded content, display one or two strong examples.
+
+Include attribution only when supplied and approved.
+
+Do not fabricate testimonials.
+
+When no testimonials exist, replace this with:
+
+* A featured achievement
+* A campaign result
+* A professional principle
+* A short “What colleagues can expect” section
+
+## Section 9: Final Call to Action
+
+Create a strong but tasteful final section.
+
+Possible copy direction:
+
+“Interested in the thinking behind the work?”
+
+Include:
+
+* Contact button
+* Résumé button
+* LinkedIn link
+* Email address
+
+Avoid aggressive sales language.
+
+---
+
+# 9. Work Index Page
+
+Create a dedicated work page containing all relevant projects.
+
+Include useful filters when there are enough projects, such as:
+
+* All
+* Campaigns
+* Content
+* Social media
+* Events
+* Digital
+* Research
+* Branding
+* Email
+* Communications
+
+Derive categories from the actual project collection.
+
+Do not show empty filters.
+
+Each project preview should communicate:
+
+* What the project was
+* Who it served
+* What the candidate did
+* Why the work mattered
+
+Allow users to scan the page quickly.
+
+Do not use an overly complex masonry layout that creates inconsistent reading order or accessibility problems.
+
+---
+
+# 10. Case-Study Page Template
+
+Each important project should receive a complete, custom case-study page.
+
+Do not simply enlarge a project card.
+
+Build a narrative that shows the candidate’s involvement and judgment.
+
+## Case-study hero
+
+Include:
+
+* Project title
+* Organization
+* Date
+* Project type
+* Candidate’s role
+* Brief summary
+* Strong hero image
+* Relevant tags
+
+## Quick project facts
+
+When provided, show:
+
+* Timeline
+* Audience
+* Channels
+* Team
+* Tools
+* Deliverables
+* Budget responsibility
+* Scope
+
+## Case-study narrative
+
+Use the following structure when applicable:
+
+### 1. Context
+
+What was happening, and why was the project needed?
+
+### 2. Objective
+
+What was the intended outcome?
+
+### 3. Audience
+
+Who was the work designed for?
+
+### 4. Candidate’s responsibility
+
+Clarify exactly what the candidate owned, supported, coordinated, created, reviewed, or measured.
+
+Do not imply the candidate completed an entire team project alone.
+
+### 5. Strategy or approach
+
+Explain the thinking behind the work.
+
+### 6. Execution
+
+Show the actual steps, deliverables, platforms, communication, timelines, and coordination work.
+
+### 7. Selected deliverables
+
+Display strong images or mockups of:
+
+* Social media content
+* Event materials
+* Emails
+* Posters
+* Presentations
+* Advertisements
+* Reports
+* Web pages
+* Campaign assets
+* Content calendars
+* Videos
+
+### 8. Challenge and response
+
+Explain a meaningful constraint, issue, change, or decision when the source material includes one.
+
+### 9. Results
+
+Use verified outcomes such as:
+
+* Engagement
+* Registrations
+* Attendance
+* Reach
+* Leads
+* Completion
+* Stakeholder feedback
+* Improved consistency
+* Successful delivery
+* Increased visibility
+* Better organization
+* Positive qualitative reception
+
+Clearly distinguish team results from the candidate’s personal contribution.
+
+### 10. Reflection
+
+Include a brief lesson or insight showing self-awareness and continuous improvement.
+
+### 11. Next project navigation
+
+At the bottom, provide:
+
+* Previous project
+* Next project
+* Return to all work
+
+The case studies should feel like concise consulting reports presented through excellent visual storytelling.
+
+---
+
+# 11. Project Image Presentation
+
+Use uploaded project assets intelligently.
+
+For screenshots and digital materials:
+
+* Place them inside clean browser, mobile, social post, presentation, or document mockups
+* Preserve the original content
+* Do not distort or crop important information
+* Allow selected images to open in a lightbox
+* Include captions where context is helpful
+
+For event photography:
+
+* Use large editorial layouts
+* Maintain natural image proportions
+* Include concise captions only when useful
+
+For multi-page documents:
+
+* Present a cover and selected spreads
+* Allow the complete PDF to be opened or downloaded when provided
+
+For videos:
+
+* Use optimized embedded players
+* Include a poster image
+* Do not autoplay with sound
+* Provide playback controls
+* Include captions when available
+
+Do not use unrelated generic stock photos to represent the candidate’s projects.
+
+When a project has no imagery, create an elegant typographic treatment using:
+
+* The project title
+* Deliverable labels
+* Key campaign language
+* Real supplied data
+* A simple editorial composition
+
+Do not fabricate campaign graphics.
+
+---
+
+# 12. About Page
+
+Create an About page that feels professional and personal without becoming overly informal.
+
+Include:
+
+* Professional introduction
+* Career story
+* Marketing perspective
+* Strengths
+* Relevant interests
+* Education
+* Values or working principles
+* Languages
+* Tools
+* Professional photo when supplied
+
+The page should explain why the candidate chose marketing and what kind of work motivates them, but only when supported by the provided information.
+
+Avoid a long autobiography.
+
+Use a balanced layout with strong typography and selected visual details.
+
+Possible supporting sections:
+
+* “How I work”
+* “What I value”
+* “Outside the brief”
+* “Tools I use”
+* “Languages”
+* “Education and certifications”
+
+Only include sections with meaningful content.
+
+---
+
+# 13. Résumé Page
+
+Build a clean web-based résumé that is easier to scan than a standard PDF.
+
+Include:
+
+* Contact information
+* Professional summary
+* Work experience
+* Education
+* Skills
+* Tools
+* Languages
+* Certifications
+* Awards
+* Relevant volunteer work
+
+Include a clear button to open or download the original résumé PDF.
+
+The downloadable résumé must be the actual uploaded file.
+
+Do not alter the résumé PDF without explicit instruction.
+
+Make the web résumé print-friendly.
+
+Use semantic HTML so it remains readable by assistive technology and applicant-screening tools.
+
+---
+
+# 14. Contact Page
+
+Create a simple, friendly contact page.
+
+Include available information such as:
+
+* Email
+* LinkedIn
+* Location at the city or region level
+* Résumé download
+* Portfolio or professional links
+
+Add a “Copy email address” interaction.
+
+A contact form may be included only when it can be made reliable.
+
+When creating a contact form:
+
+* Include name, email, subject, and message
+* Add clear validation
+* Add success and error states
+* Prevent spam
+* Never expose private keys in front-end code
+* Do not create a fake form that appears to submit but does nothing
+
+When no email service is configured, prioritize a direct email link instead.
+
+---
+
+# 15. Footer
+
+Create a restrained footer containing:
+
+* Candidate name
+* Short positioning statement
+* Email
+* LinkedIn
+* Résumé
+* Copyright year
+* “Designed and built as a personal professional portfolio”
+
+Do not mention Replit, AI, templates, or the technology stack in the visible footer.
+
+---
+
+# 16. Motion and Interaction
+
+Use subtle, high-quality animation.
+
+Recommended interactions:
+
+* Gentle hero content entrance
+* Small navigation transition on scroll
+* Image reveal as projects enter the viewport
+* Underline or arrow movement on links
+* Project-image scale of no more than approximately 1.02 on hover
+* Small card elevation
+* Smooth page transitions
+* Animated number display only for verified metrics
+* Lightbox transition for project visuals
+* Refined mobile menu transition
+
+Animation timing should generally remain between 150ms and 450ms.
+
+Avoid:
+
+* Excessive parallax
+* Cursor-following effects
+* Large bouncing elements
+* Scroll hijacking
+* Loading screens that delay access
+* Constantly moving backgrounds
+* 3D effects
+* Horizontal scrolling sections on mobile
+* Animating every paragraph
+* Effects that distract from the work
+
+Respect the user’s `prefers-reduced-motion` setting.
+
+The website should remain fully usable with animation disabled.
+
+---
+
+# 17. Technical Stack
+
+Build the site using:
+
+* React
+* TypeScript
+* Vite
+* Tailwind CSS
+* React Router
+* Framer Motion for restrained animation
+* Lucide icons when icons are necessary
+
+Use a clean and maintainable project structure.
+
+Suggested structure:
+
+```text
+src/
+  components/
+  layouts/
+  pages/
+  sections/
+  data/
+  hooks/
+  utils/
+  styles/
+public/
+  assets/
+    profile/
+    projects/
+    documents/
+```
+
+Store editable portfolio content in a centralized typed data file such as:
+
+```text
+src/data/portfolio.ts
+```
+
+Create interfaces for:
+
+* Candidate
+* Experience
+* Education
+* Project
+* ProjectMetric
+* Skill
+* Testimonial
+* ContactLink
+* Certification
+
+Do not scatter hardcoded portfolio information across dozens of components.
+
+The content structure should make it easy to:
+
+* Add a new project
+* Reorder projects
+* Feature or unfeature projects
+* Change project categories
+* Update text
+* Replace images
+* Update résumé and contact links
+
+Use reusable components while still allowing case-study layouts to feel distinct.
+
+---
+
+# 18. Responsive Experience
+
+The website must be excellent at all viewport sizes.
+
+Test at minimum:
+
+* 320px
+* 375px
+* 390px
+* 430px
+* 768px
+* 1024px
+* 1280px
+* 1440px
+* 1920px
+
+Requirements:
+
+* No horizontal overflow
+* No clipped headings
+* No unreadably small text
+* No overlapping navigation
+* Buttons must remain easy to tap
+* Project images must preserve their usefulness
+* Mobile spacing must remain generous
+* Filter controls must wrap properly
+* Tables or fact sections must adapt gracefully
+* The hero should not consume several screens on mobile
+* Contact information must be easy to use on a phone
+
+Do not simply shrink the desktop layout. Intentionally redesign complex sections for mobile.
+
+---
+
+# 19. Accessibility
+
+Meet WCAG 2.2 AA expectations wherever practical.
+
+Include:
+
+* Semantic HTML
+* Logical heading hierarchy
+* Keyboard-accessible navigation
+* Visible focus states
+* Skip-to-content link
+* Accurate alt text
+* Descriptive link labels
+* Form labels
+* Helpful error messages
+* Sufficient colour contrast
+* Reduced-motion support
+* Proper modal focus management
+* Escape-key support for lightboxes and menus
+* Touch targets of at least approximately 44px
+* No information communicated through colour alone
+
+Decorative images should use empty alt text.
+
+Project images should have meaningful alt text describing what the hiring manager needs to understand.
+
+---
+
+# 20. Performance
+
+Prioritize speed and reliability.
+
+Implement:
+
+* Responsive images
+* WebP or AVIF where appropriate
+* Image compression
+* Lazy loading below the fold
+* Preloading only for essential hero assets
+* Font optimization
+* Code splitting by route
+* Minimal third-party dependencies
+* Optimized animation
+* Stable image aspect ratios
+* No layout shifts
+* No unnecessary network requests
+
+Target:
+
+* Lighthouse Performance: 90 or higher
+* Accessibility: 95 or higher
+* Best Practices: 95 or higher
+* SEO: 95 or higher
+
+The site must load well even when opened quickly during a hiring review.
+
+---
+
+# 21. SEO and Sharing
+
+Add professional metadata for every page.
+
+Include:
+
+* Page titles
+* Meta descriptions
+* Canonical configuration
+* Open Graph metadata
+* Social sharing preview
+* Candidate name
+* Relevant professional title
+* Project-specific metadata
+* Favicon or monogram
+* `robots.txt`
+* Sitemap
+* Structured data for a person and creative work where appropriate
+
+Do not keyword-stuff the site.
+
+The social preview should look professional when the portfolio is sent through LinkedIn, email, or messaging applications.
+
+---
+
+# 22. Privacy and Professionalism
+
+Before publishing, inspect the supplied files for private information.
+
+Do not publicly expose:
+
+* Home address
+* Personal identification numbers
+* Private phone numbers unless explicitly intended
+* Confidential client information
+* Internal financial information
+* Private email threads
+* Unreleased campaign information
+* Passwords
+* API keys
+* Unapproved contact details
+* Sensitive analytics dashboards
+* Names that appear incidentally in screenshots
+
+When sensitive information appears inside an image, create a redacted copy for the portfolio while preserving the original source file.
+
+Do not invent client approval.
+
+Add a discreet project note when appropriate:
+
+“Selected details have been omitted or anonymized to respect confidentiality.”
+
+---
+
+# 23. Bilingual Support
+
+Do not create a language toggle unless complete English and French content is available or specifically requested.
+
+When both complete versions are provided:
+
+* Add a clear EN/FR language switcher
+* Preserve the user’s selection
+* Ensure every page is fully translated
+* Use proper Canadian French
+* Do not mix languages on one page
+* Create language-specific metadata
+* Keep routes and navigation consistent
+
+Do not automatically publish low-quality machine-translated portfolio copy.
+
+---
+
+# 24. Content Quality Control
+
+After extracting and rewriting the content, verify every page for:
+
+* Correct names
+* Correct job titles
+* Correct dates
+* Correct company names
+* Correct links
+* Correct spelling
+* Consistent tense
+* Consistent capitalization
+* Consistent project categories
+* Clear distinction between individual and team work
+* No repeated paragraphs
+* No unsupported results
+* No placeholder copy
+* No lorem ipsum
+* No duplicated project images
+* No broken résumé button
+* No blank project pages
+
+Use Canadian English unless the supplied materials establish another preference.
+
+---
+
+# 25. Final Experience Standards
+
+The final website should feel:
+
+* Custom designed
+* Polished
+* Calm
+* Credible
+* Memorable
+* Easy to navigate
+* Easy to scan
+* Rich enough to demonstrate experience
+* Restrained enough for a professional hiring context
+
+A hiring manager should never have to search for the candidate’s best work.
+
+Prioritize the content in this order:
+
+1. Most relevant and impressive work
+2. Strongest verified outcomes
+3. Candidate’s exact contribution
+4. Marketing coordination abilities
+5. Communication and organizational skills
+6. Supporting career information
+7. Personal details
+
+Do not prioritize chronological order when a relevance-based order creates a stronger first impression.
+
+---
+
+# 26. Required Final Validation
+
+Before considering the website complete, verify:
+
+* Every navigation item works
+* Every project opens correctly
+* Every image loads
+* Every image has appropriate alt text
+* The résumé opens and downloads
+* Email and LinkedIn links work
+* Mobile navigation works
+* The site supports keyboard navigation
+* The site supports reduced motion
+* There are no console errors
+* There are no TypeScript errors
+* There are no broken routes
+* There is no horizontal overflow
+* The site works after a direct refresh on a case-study URL
+* The 404 page works
+* Metadata is complete
+* The site does not mention AI or Replit
+* No unsupported information has been added
+* No BDC logo has been used
+* The portfolio does not falsely imply affiliation with BDC
+
+---
+
+# 27. Implementation Workflow
+
+Complete the work in the following order without stopping after the planning stage:
+
+1. Read and analyze all uploaded documents
+2. Extract the candidate’s factual information
+3. Create a content inventory
+4. Rank projects by relevance and strength
+5. Define the site architecture
+6. Establish design tokens
+7. Build the typed content data structure
+8. Build reusable components
+9. Build the homepage
+10. Build the project index
+11. Build every relevant case-study page
+12. Build the About page
+13. Build the Résumé page
+14. Build the Contact page
+15. Add responsive behaviour
+16. Add restrained animation
+17. Add accessibility improvements
+18. Optimize images and performance
+19. Add metadata and sharing previews
+20. Test the complete website
+21. Fix all errors and unfinished states
+22. Provide clear instructions explaining where the content and images can be edited
+
+Do not produce only a wireframe or design proposal.
+
+Build the complete functional website.
+
+When a minor design decision is not specified, make the choice that best supports clarity, credibility, usability, and the candidate’s employment objective.
+
+The finished result must be ready to publish and confidently share with the BDC hiring manager.
