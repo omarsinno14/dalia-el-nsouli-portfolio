@@ -61,19 +61,22 @@ export function About() {
           {/* Left: The Art That I Capture */}
           <FadeIn>
             <div className="space-y-6">
-              <div className="aspect-[4/3] bg-muted/60 overflow-hidden border border-foreground/5">
-                {/* Upload your two gallery / museum photos and swap these src paths */}
-                <div className="w-full h-full flex items-center justify-center text-muted-foreground/40 text-sm italic select-none">
-                  Gallery photo — upload to replace
-                </div>
+              <div className="overflow-hidden">
+                <img
+                  src={candidate.paintingImages[1].src}
+                  alt={candidate.paintingImages[1].alt}
+                  className="w-full h-auto object-cover"
+                />
               </div>
               <h2 className="text-4xl md:text-5xl font-display font-medium leading-tight text-foreground/90 uppercase tracking-tight">
                 The Art That<br />I Capture
               </h2>
-              <div className="aspect-[4/3] bg-muted/60 overflow-hidden border border-foreground/5">
-                <div className="w-full h-full flex items-center justify-center text-muted-foreground/40 text-sm italic select-none">
-                  Gallery photo — upload to replace
-                </div>
+              <div className="overflow-hidden">
+                <img
+                  src={candidate.paintingImages[7].src}
+                  alt={candidate.paintingImages[7].alt}
+                  className="w-full h-auto object-cover"
+                />
               </div>
             </div>
           </FadeIn>

@@ -400,9 +400,10 @@ export const projects: Project[] = [
           { src: '/assets/work/student-conferences/image113.webp', alt: 'SSUNS opening ceremony recap post' },
         ],
         videos: [
-          { src: '/assets/work/student-conferences/icao-ssuns-reel-2.mp4', title: 'ICAO SSUNS Reel 2' },
-          { src: '/assets/work/student-conferences/icao-ssuns-reel.mp4', title: 'ICAO SSUNS Reel' },
-          { src: '/assets/work/student-conferences/day2-recap-ssuns.mp4', title: 'Day 2 Recap SSUNS Reel 3' },
+          { src: 'https://drive.google.com/file/d/11zIbiTu_X559sBOiUYs5RBxhIa8r2teZ/view', title: 'SSUNS Reel 1 — ICAO venue' },
+          { src: 'https://drive.google.com/file/d/1V3PSPsSIiH8QALFgx728y5qz9M4FSpW1/view', title: 'SSUNS Reel 2' },
+          { src: 'https://drive.google.com/file/d/1KYqT7Pr5EzGTdOnh6p5YTkpguHKvz7EH/view', title: 'SSUNS Reel 3 — Day 2 Recap' },
+          { src: 'https://drive.google.com/file/d/1P3pwGWYI6rZCMQRA7E0vgm5C6z8Q_ZMa/view', title: 'SSUNS Reel 4' },
         ],
       },
       {
@@ -544,7 +545,11 @@ export const contentPortfolio: ContentPortfolioItem[] = [
           { src: '/assets/work/womens-day/image34.webp', alt: 'International Women\u2019s Day social content' },
         ],
         videos: [
-          { src: '/assets/work/radiant-girls/qa-camp-experience.mp4', title: 'Q&A about camp experience' },
+          { src: 'https://drive.google.com/file/d/1eNan2lcv3has0lP_MPulPRFx512wTSnYlsp4vy87nlM/view', title: 'IWD Reel 1' },
+          { src: 'https://drive.google.com/file/d/10dM6tPQcDjNo-x-J9eqfi3Mcsm3-UmQ7/view', title: 'IWD Reel 2' },
+          { src: 'https://drive.google.com/file/d/1r-VR4GYa_Y5VIYzuGyco-M-PHW--L-lJ/view', title: 'IWD Reel 3' },
+          { src: 'https://drive.google.com/file/d/1YOdgaPLWpgn-_fHSXdmnw7bhthNBfGOz/view', title: 'IWD Reel 4' },
+          { src: '/assets/work/radiant-girls/qa-camp-experience.mp4', title: 'Q&A — camp experience' },
         ],
       },
     ],
