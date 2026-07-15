@@ -3,6 +3,7 @@ import { Link } from "wouter";
 import { FadeIn } from "@/components/animations";
 import { ArrowRight } from "lucide-react";
 import { ImageGallery } from "@/components/Lightbox";
+import { VideoGallery } from "@/components/VideoGallery";
 
 export function Work() {
   return (
@@ -80,11 +81,16 @@ export function Work() {
                 </div>
                 <div className="space-y-8">
                   {item.galleries.map((group, gi) => (
-                    <div key={gi}>
+                    <div key={gi} className="space-y-4">
                       {item.galleries.length > 1 && (
                         <h4 className="text-xs font-bold uppercase tracking-widest text-muted-foreground mb-3">{group.title}</h4>
                       )}
-                      <ImageGallery images={group.images} className="grid grid-cols-3 gap-3" itemClassName="aspect-square" />
+                      {group.images.length > 0 && (
+                        <ImageGallery images={group.images} className="grid grid-cols-3 gap-3" itemClassName="aspect-square" />
+                      )}
+                      {group.videos && group.videos.length > 0 && (
+                        <VideoGallery videos={group.videos} />
+                      )}
                     </div>
                   ))}
                 </div>

@@ -319,6 +319,14 @@ export const projects: Project[] = [
         })),
       },
       {
+        title: 'Adobe Illustrator — sticker designs',
+        images: [
+          { src: `${HAWA}/image83.webp`, alt: 'HAWA Initiative sticker design created in Adobe Illustrator', caption: 'Sticker design created in Adobe Illustrator' },
+          { src: `${HAWA}/image84.webp`, alt: 'HAWA Initiative sticker design created in Adobe Illustrator', caption: 'Sticker design created in Adobe Illustrator' },
+          { src: `${HAWA}/image85.webp`, alt: 'HAWA Initiative sticker design created in Adobe Illustrator', caption: 'Sticker design created in Adobe Illustrator' },
+        ],
+      },
+      {
         title: 'Logo directions explored',
         images: [
           { src: `${HAWA}/image86.webp`, alt: 'Logo concept 1: a wind and olive leaf motif' },
